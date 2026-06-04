@@ -90,3 +90,15 @@ Analysis:
 Several IVF patients achieved successful pregnancies within a relatively short duration.
 IVF may reduce the time required to achieve pregnancy for some couples.
 Treatment effectiveness can vary depending on age, reproductive health, and lifestyle factors.
+
+--------------------------------------------- Overall Project Insights -----------------------------------------------------
+
+Overall Project Insights
+
+After analyzing fertility-related factors, the following patterns emerged:
+
+Smoking is associated with lower pregnancy success.
+ Higher sperm counts are commonly observed in successful pregnancies.
+ Fertility treatments such as IVF and Medication improve success rates compared to no treatment.
+ Large age gaps between partners do not necessarily prevent successful pregnancies.
+ Fertility outcomes depend on multiple interacting factors including age, reproductive health, lifestyle habits, and treatment choice.
