@@ -1,4 +1,4 @@
-Fertility Treatment Analysis using SQL
+Fertility Treatment Analysis using SQL and power BI dashboard
 
 Project Overview :-
 
@@ -33,6 +33,7 @@ Data Cleaning
 Aggregate Functions
 Conditional Aggregation
 Exploratory Data Analysis (EDA)
+power BI
 
 ------------------------------------------ Analysis & Findings ---------------------------------------------
 
